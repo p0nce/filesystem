@@ -35,11 +35,19 @@ MIT + BSL-1.0.
 
 See the `std::filesystem` documentation here: https://en.cppreference.com/cpp/filesystem
 
+
+## Note about races
+
+Parallel unittests are racey since manipulating files by path (instead 
+of open handles) is inherently racey.
+**Use `-t 1` when testing as in `dub test -- -t 1`.**
+
+
 ## Bugs and limitations
 
 - Windows UNC path, `\\?\` and `\\.\` root pathes aren't yet supported.
   Windows path can't exceed `MAX_PATH` yet.
-
+- `copy` is unfinished.
 
 ## Dependencies
 
