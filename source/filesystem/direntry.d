@@ -354,7 +354,7 @@ class RecursiveDirectoryRange {
         // there must be at least one range in the stack
         assert(! stack.empty); 
 
-       // bool found = false;
+
         bool doNotPop = false;
         while(true) {
             final switch(state) {

@@ -32,11 +32,12 @@ import filesystem.internals;
 
     In our case we choose to detect a preferred directory separator
     from input and use that in further operations. A native-compatible
-    path can be obtained with `.native()` which can be NOT still 
+    path can be obtained with `.native()` which can still NOT 
     be used in `fopen` since `fopen` doesn't accept UTF-8 on Windows.
+    (either use Windows functions, or `_wfopen`).
 
     On POSIX systems, the generic format is the native format and 
-    there is no need to distinguish or convert between them. 
+    there is no need to distinguish or convert between them.
 
     Important: `Path` is just a `nstring`. It implicitely converts to 
     a `nstring`, and a path is empty iff its string `str` is empty.

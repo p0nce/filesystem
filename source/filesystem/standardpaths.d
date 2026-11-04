@@ -2,7 +2,6 @@
     Functions for retrieving standard paths in cross-platform manner.
 
     Also: getting XDG base directories.
-    Note: These functions are defined only on freedesktop systems.
 
     Reference: 
         https://specifications.freedesktop.org/basedir/latest/

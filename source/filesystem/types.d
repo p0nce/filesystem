@@ -1,5 +1,5 @@
 /**
-    Types that are part of the`API.
+    Types that are part of the API.
 
     Copyright: Guillaume Piolat 2026.
     License: MIT (https://mit-license.org/)
@@ -24,7 +24,7 @@ import numem.lifetime;
     The only exception that need some special user treatment is 
     `FileNotFoundException`, otherwise there is little reason to 
     catch `InvalidPathException` since it's indistinguishable from an
-    I/O error.
+    I/O error in most logic.
 */
 
 /**

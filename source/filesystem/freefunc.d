@@ -199,7 +199,7 @@ void copy(Path from, Path to, CopyOptions opts) {
         stfrom = symlinkStatus(from);
     else
         stfrom = status(from);
-    // At this point, from guaranteed to exist
+    // At this point, `from` is guaranteed to exist
 
     // Get status of `to`
     bool toExists;
@@ -279,7 +279,7 @@ void copy(Path from, Path to, CopyOptions opts) {
 
 
 /**
-    Copies a single file from from to to, using the copy options 
+    Copies a single file from `from` to `to`, using the copy options 
     indicated by options.
 
     Throws: `FileSystemException`, `FileNotFoundException`.
