@@ -48,6 +48,9 @@ of open handles) is inherently racey.
 - Windows UNC path, `\\?\` and `\\.\` root pathes aren't yet supported.
   Windows path can't exceed `MAX_PATH` yet.
 - `copy` is unfinished.
+- Currently unusable in a Dplug plugin: exceptions can't be thrown 
+  with either nurt or a disabled druntime, and missing files are 
+  handled by throwing internally.
 
 ## Dependencies
 
